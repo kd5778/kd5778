@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 I’m **Krish Dhaked**, a Sophomore at **IIIT Allahabad** (B.Tech IT–BI)  <br>👀 I’m interested in competitive programming, problem-solving, and building real-life software solutions  <br>🌱 I’m currently learning DSA (C++), Competitive Programming, and MERN Stack (MongoDB, Express, React, Node.js)  <br>💞️ I’m looking to collaborate on **MERN stack projects** <br>💬 Ask me about C++, DSA, competitive programming strategies, and beginner MERN development  <br>⚡ Fun fact: Debugging feels more satisfying than writing new code 😄<br>
+🎓 I’m **Krish Dhaked**, a Pre Final Year at **IIIT Allahabad** (B.Tech IT–BI)  <br>👀 I’m interested in competitive programming, problem-solving, and building real-life software solutions  <br>🌱 I’m currently learning DSA (C++), Competitive Programming, and MERN Stack (MongoDB, Express, React, Node.js)  <br>💞️ I’m looking to collaborate on **MERN stack projects** <br>💬 Ask me about C++, DSA, competitive programming strategies, and beginner MERN development  <br>⚡ Fun fact: Debugging feels more satisfying than writing new code 😄<br>
 
 
 ## 🌐 Socials:
